@@ -79,26 +79,19 @@
 <dialog class="preview-lightbox" id="preview-lightbox"><button class="dialog-close" type="button" aria-label="Close preview">×</button><img id="preview-lightbox-img" src="" alt=""><p id="preview-lightbox-cap"></p></dialog>
 <section class="wrap related-section"><p class="eyebrow">KEEP EXPLORING</p><h2>Another page to discover.</h2><div class="related-grid"><a href="/books/the-time-diving-submarine-b2-kingdom-of-armored-fish/" class="related-card"><img src="/assets/covers/the-time-diving-submarine-b2-kingdom-of-armored-fish.webp" alt="" loading="lazy" width="430" height="304"><b>The Time-Diving Submarine — Book 2: Kingdom of Armored Fish</b></a><a href="/books/the-time-diving-submarine-b3-giants-beneath-the-waves/" class="related-card"><img src="/assets/covers/the-time-diving-submarine-b3-giants-beneath-the-waves.webp" alt="" loading="lazy" width="430" height="304"><b>The Time-Diving Submarine — Book 3: Giants Beneath the Waves</b></a></section></main>
 <footer><div class="wrap footer-inner"><div><strong>Nile Coloring Books</strong><p>Made for curious minds and colorful moments. A small shop from Cairo, Egypt.</p><p>Questions about an order? Email us: <a href="mailto:sherif.in.26@gmail.com">sherif.in.26@gmail.com</a></p></div>
-<div><a href="/#books">Books</a><a href="/#studio">Color a page</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="https://viesearch.com/2amuv/nile-coloring-books" target="_blank" rel="noopener noreferrer">Nile Coloring Books on Viesearch ↗</a></div><p class="visitor-count">👀 Visitors: <span id="visitor-count">…</span></p><span>© 2026 Nile Coloring Books</span></div></footer>
+<div><a href="/#books">Books</a><a href="/#studio">Color a page</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="https://viesearch.com/2amuv/nile-coloring-books" target="_blank" rel="noopener noreferrer">Nile Coloring Books on Viesearch ↗</a></div><span>© 2026 Nile Coloring Books</span></div></footer>
 <script>
-// Visitor counter (CountAPI alternative) — same key as the homepage; localStorage
-// flag means one browser counts once, reloads and other pages only read.
+// Visitor counter — silent: counts one visit per browser, shows nothing on the page.
+// The total is shown only on the unlisted /stats/ page (not in the sitemap).
 (function () {
-  var el = document.getElementById("visitor-count");
-  if (!el) return;
   var KEY = "nilecoloringbooks-com-visits";
   var seen = null;
   try { seen = localStorage.getItem("nbc-counted"); } catch (e) {}
   var url = seen ? "https://countapi.mileshilliard.com/api/v1/get/" + KEY
                  : "https://countapi.mileshilliard.com/api/v1/hit/" + KEY;
-  var done = false;
-  var timer = setTimeout(function () { if (!done) el.textContent = "—"; }, 6000);
-  fetch(url).then(function (r) { return r.json(); }).then(function (d) {
-    if (!d || !isFinite(Number(d.value))) throw new Error("bad counter value");
-    done = true; clearTimeout(timer);
-    el.textContent = Number(d.value).toLocaleString("en-US");
+  fetch(url).then(function (r) { return r.json(); }).then(function () {
     try { localStorage.setItem("nbc-counted", "1"); } catch (e) {}
-  }).catch(function () { done = true; clearTimeout(timer); el.textContent = "—"; });
+  }).catch(function () {});
 })();
 </script>
 

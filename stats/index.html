@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>عدد زوار الموقع — Nile Coloring Books</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#fff8ec;color:#3b2b1a;text-align:center;padding:48px 16px;margin:0}
+h1{font-size:22px;margin:0 0 8px}
+.num{font-size:72px;font-weight:800;color:#c0392b;margin:16px 0 4px}
+.sub{font-size:15px;color:#7a6a55}
+.note{font-size:13px;color:#9a8a74;margin-top:32px}
+button{margin-top:20px;padding:10px 22px;font-size:15px;border:0;border-radius:10px;background:#c0392b;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>عدد زوار موقع Nile Coloring Books</h1>
+<div class="num" id="total">…</div>
+<div class="sub">زائر (متصفح مختلف) منذ بداية العدّاد</div>
+<div class="sub" id="updated"></div>
+<button onclick="load()">تحديث الرقم</button>
+<p class="note">الصفحة دي مخفية — مش مربوطة من أي مكان في الموقع، ومش موجودة في خريطة الموقع ولا في محركات البحث. الرقم ده لينا بس.</p>
+<script>
+function load(){
+  document.getElementById("total").textContent = "…";
+  fetch("https://countapi.mileshilliard.com/api/v1/get/nilecoloringbooks-com-visits")
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      document.getElementById("total").textContent = Number(d.value).toLocaleString("en-US");
+      document.getElementById("updated").textContent = "آخر تحديث: " + new Date().toLocaleString("ar-EG");
+    })
+    .catch(function(){ document.getElementById("total").textContent = "—"; });
+}
+load();
+</script>
+</body>
+</html>

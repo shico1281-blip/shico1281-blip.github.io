@@ -223,5 +223,19 @@
   </div>
 </div>
 
+<script>
+// Visitor counter — silent: counts one visit per browser, shows nothing on the page.
+// The total is shown only on the unlisted /stats/ page (not in the sitemap).
+(function () {
+  var KEY = "nilecoloringbooks-com-visits";
+  var seen = null;
+  try { seen = localStorage.getItem("nbc-counted"); } catch (e) {}
+  var url = seen ? "https://countapi.mileshilliard.com/api/v1/get/" + KEY
+                 : "https://countapi.mileshilliard.com/api/v1/hit/" + KEY;
+  fetch(url).then(function (r) { return r.json(); }).then(function () {
+    try { localStorage.setItem("nbc-counted", "1"); } catch (e) {}
+  }).catch(function () {});
+})();
+</script>
 </body>
 </html>
