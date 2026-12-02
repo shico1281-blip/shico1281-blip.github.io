@@ -1,4 +1,4 @@
-// Nile Coloring Books — site v1.9.2 (Black Friday offer links + Creem live checkout with discount).
+// Nile Coloring Books — site v1.9.2 (Christmas offer links + Creem live checkout with discount).
 // The catalog is intentionally data-driven. Add new books to catalog.json.
 const catalogNode = document.querySelector("#catalog");
 const dialog = document.querySelector("#book-dialog");
@@ -12,17 +12,22 @@ const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({
 const cardColor = value => /^#[0-9a-fA-F]{6}$/.test(value || "") ? value : "#edf1e7";
 
 
-// Black Friday — whole November 2026 (Nov 8-30). Sale prices are computed from
+// Christmas — December 2026 (Dec 1–25). Sale prices are computed from
 // catalog.json, never stored: original prices stay untouched.
-const BF_CODE = "BLACKFRIDAY30";
-const BF_END = new Date("2026-11-30T23:59:59+02:00");
-const salePrice = price => price == null ? null : (Math.round(Number(price) * 70) / 100).toFixed(2);
+const XM_CODE = "CHRISTMAS50";
+// The buy-dialog note shows the code that actually applies at Creem
+// checkout: CHRISTMAS50B for the 70 products on Creem's second code
+// (catalog.json carries the per-item code in creemUrl). Gumroad always
+// uses CHRISTMAS50, so a CHRISTMAS50B book shows CHRISTMAS50B here.
+const dialogCode = book => (book.creemUrl && book.creemUrl.includes("CHRISTMAS50B")) ? "CHRISTMAS50B" : XM_CODE;
+const XM_END = new Date("2026-12-25T23:59:59+02:00");
+const salePrice = price => price == null ? null : (Math.round(Number(price) * 50) / 100).toFixed(2);
 
-// Black Friday on Creem — verified checkout totals with BLACKFRIDAY30.
-// Creem rounds differently from Gumroad ($3.99 -> $2.80 on Creem, $2.79 on
-// Gumroad), so the Creem price is a lookup, never computed from salePrice().
-const CREEM_TOTALS = {"1.49": "1.05", "2.25": "1.58", "2.99": "2.10", "3.75": "2.63", "3.99": "2.80", "4.49": "3.15", "6.99": "4.90"};
-const creemPrice = price => price == null ? null : (CREEM_TOTALS[Number(price).toFixed(2)] || salePrice(price));
+// Christmas on Creem — verified checkout totals with CHRISTMAS50.
+// At 50% the Creem totals coincide with Gumroad's computed prices, so the
+// lookup mirrors salePrice() (kept as a lookup, never computed).
+const XM_CREEM_TOTALS = {"1.49": "0.75", "2.25": "1.13", "2.99": "1.50", "3.75": "1.88", "3.99": "2.00", "4.49": "2.25", "4.99": "2.50", "6.99": "3.50"};
+const creemPrice = price => price == null ? null : (XM_CREEM_TOTALS[Number(price).toFixed(2)] || salePrice(price));
 // The price shown on a card/dialog is the cheapest actually-buyable sale
 // price: Gumroad's when a Gumroad link exists, otherwise Creem's.
 const shownSalePrice = book => book.purchaseUrl ? salePrice(book.price) : creemPrice(book.price);
@@ -82,10 +87,10 @@ function openBook(slug) {
   const checkoutURL = safeCheckoutURL(book.purchaseUrl);
   const creemURL = safeCheckoutURL(book.creemUrl);
   const gumroadCheckout = checkoutURL
-    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Get the book · ${book.price == null ? "See price" : money(salePrice(book.price))} →</a><p class="bf-dialog-note">🖤 Black Friday: 30% off applies automatically at checkout · Code <code class="bf-code">${BF_CODE}</code> — ends Nov 30, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
+    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Get the book · ${book.price == null ? "See price" : money(salePrice(book.price))} →</a><p class="xm-dialog-note">✦ Christmas: 50% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
     : "";
   const creemCheckout = creemURL
-    ? `<a class="button ${checkoutURL ? "button-secondary" : "button-primary"}" href="${escapeHTML(creemURL.href)}" target="_blank" rel="noopener noreferrer">${checkoutURL ? "Buy with Creem" : "Get the book"} · ${book.price == null ? "See price" : money(creemPrice(book.price))} →</a>${checkoutURL ? "" : `<p class="bf-dialog-note">🖤 Black Friday: 30% off applies automatically at checkout · Code <code class="bf-code">${BF_CODE}</code> — ends Nov 30, 2026.</p>`}<p class="book-actual-note">${checkoutURL ? "Also on Creem — checkout opens on creem.io." : "Checkout opens on creem.io."}</p>`
+    ? `<a class="button ${checkoutURL ? "button-secondary" : "button-primary"}" href="${escapeHTML(creemURL.href)}" target="_blank" rel="noopener noreferrer">${checkoutURL ? "Buy with Creem" : "Get the book"} · ${book.price == null ? "See price" : money(creemPrice(book.price))} →</a>${checkoutURL ? "" : `<p class="xm-dialog-note">✦ Christmas: 50% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p>`}<p class="book-actual-note">${checkoutURL ? "Also on Creem — checkout opens on creem.io." : "Checkout opens on creem.io."}</p>`
     : "";
   const checkout = (gumroadCheckout || creemCheckout)
     ? gumroadCheckout + creemCheckout
@@ -113,8 +118,11 @@ function safeCheckoutURL(value) {
     // v1.2.5: Gumroad checkout shows no discount-code field, so the offer
     // link must carry the code — set() is idempotent if catalog.json
     // already has it. Same for Creem: the discount is redeemed via the link.
-    if (host === "gumroad.com" || host.endsWith(".gumroad.com")) url.searchParams.set("offer_code", BF_CODE);
-    if (host === "creem.io" || host.endsWith(".creem.io")) url.searchParams.set("discount_code", BF_CODE);
+    // Christmas: most products use CHRISTMAS50, but 70 products are on
+    // CHRISTMAS50B (Creem's 100-product cap) — catalog.json carries the
+    // per-item code, so only set the default when the link has none.
+    if (host === "gumroad.com" || host.endsWith(".gumroad.com")) url.searchParams.set("offer_code", XM_CODE);
+    if (host === "creem.io" || host.endsWith(".creem.io")) { if (!url.searchParams.has("discount_code")) url.searchParams.set("discount_code", XM_CODE); }
     return url;
   } catch { return null; }
 }
@@ -157,14 +165,14 @@ dialog.addEventListener("click", event => { if (event.target === dialog) dialog.
 document.querySelector("#year").textContent = new Date().getFullYear();
 loadCatalog();
 
-// Black Friday countdown: days left until Nov 30, 2026 (Cairo time).
+// Christmas countdown: days left until Dec 25, 2026 (Cairo time).
 (function () {
-  var el = document.getElementById("bf-days");
+  var el = document.getElementById("xm-days");
   if (!el) return;
   var now = new Date();
-  var diff = BF_END - now;
+  var diff = XM_END - now;
   var days = Math.ceil(diff / 86400000);
-  el.textContent = diff <= 0 ? "· Sale ended Nov 30" : days > 1 ? "· " + days + " days left" : days === 1 ? "· Last day!" : "· Ends tonight!";
+  el.textContent = diff <= 0 ? "· Sale ended Dec 25" : days > 1 ? "· " + days + " days left" : days === 1 ? "· Last day!" : "· Ends tonight!";
 })();
 
 // Visitor counter (CountAPI alternative, no signup). First visit from a browser
