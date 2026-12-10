@@ -15,13 +15,12 @@ const cardColor = value => /^#[0-9a-fA-F]{6}$/.test(value || "") ? value : "#edf
 // Christmas — December 2026 (Dec 1–25). Sale prices are computed from
 // catalog.json, never stored: original prices stay untouched.
 const XM_CODE = "CHRISTMAS50";
-// v1.9.43: YULEVERRA70B joins the 70% list (B13-B16 carry it in creemUrl);
 // v1.9.42: Creem codes are product-list-locked; new books carry their own
 // code (CHRISTMAS70, YULEVERRA70, COZY70, FLIGHT50) in creemUrl. The dialog
 // reads the code from the link and prices Creem checkout from its discount
 // (70% codes -> $1.20 on a $3.99 book, verified live). Gumroad always uses
 // CHRISTMAS50, so the note still names the Creem code, as before.
-const XM_70_CODES = ["CHRISTMAS70", "YULEVERRA70", "YULEVERRA70B", "COZY70"];
+const XM_70_CODES = ["CHRISTMAS70", "YULEVERRA70", "COZY70"];
 const creemCode = book => {
   try {
     const u = new URL(book.creemUrl || "");
