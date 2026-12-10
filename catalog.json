@@ -5475,7 +5475,7 @@
  },
  {
   "slug": "airport-b2-my-first-flight",
-  "title": "Airport \u2014 Book 2: My First Flight",
+  "title": "Airport Coloring Book for Kids | My First Flight",
   "category": "kids",
   "kind": "Coloring book",
   "label": "Ages 4\u201310",
@@ -5484,7 +5484,7 @@
   "width": 430,
   "height": 608,
   "cardColor": "#dcebf7",
-  "description": "Airport \u2014 Book 2: My First Flight. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. Join Theo and Ben on their very first flight: checking in at the airport, boarding the plane, looking out the window at the clouds, and landing somewhere new. 7 color swatches on every page. A4 print + view PDFs included.",
+  "description": "A printable A4 airport coloring book for ages 4\u201310. Follow Theo and Ben through check-in, boarding and takeoff. Preview three real pages before you buy.",
   "purchaseUrl": "https://sherif261.gumroad.com/l/agdeyf?offer_code=CHRISTMAS50",
   "keyword": "Airport coloring story book for kids",
   "shelf": "ages-4-7",
@@ -5703,5 +5703,137 @@
    }
   ],
   "creemUrl": "https://www.creem.io/payment/prod_hndLfJpD3z63w1wGb6f92?discount_code=YULEVERRA70"
+ },
+ {
+  "slug": "yuleverra-b13-santa-portrait-medallions",
+  "title": "Yuleverra \u2014 Book 13: Santa Portrait Medallions",
+  "category": "adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "price": 3.99,
+  "image": "assets/covers/yuleverra-b13-santa-portrait-medallions.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f7ead0",
+  "description": "Yuleverra \u2014 Book 13: Santa Portrait Medallions: 30 Christmas ornamental mandala colouring pages for adults (Printable PDF, A4). Santa portraits in gilded medallion frames, holly, pinecones and swirling filigree, drawn as detailed line art. Every page comes with its own full-colour guide showing that page\u2019s scene. 31 pages in one PDF set: cover + 30 colouring pages, A4. Print as many copies as you need for yourself (personal use).",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/nbncfg?offer_code=CHRISTMAS50",
+  "keyword": "Yuleverra Christmas mandala coloring book for adults",
+  "shelf": "quiet",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/yuleverra-b13-santa-portrait-medallions/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/yuleverra-b13-santa-portrait-medallions/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/yuleverra-b13-santa-portrait-medallions/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/payment/prod_2O0vM2lGXdvPJxqCn1xl1a?discount_code=YULEVERRA70B"
+ },
+ {
+  "slug": "yuleverra-b14-reindeer-portrait-mandalas",
+  "title": "Yuleverra \u2014 Book 14: Reindeer Portrait Mandalas",
+  "category": "adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "price": 3.99,
+  "image": "assets/covers/yuleverra-b14-reindeer-portrait-mandalas.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#d9e8dd",
+  "description": "Yuleverra \u2014 Book 14: Reindeer Portrait Mandalas: 30 Christmas ornamental mandala colouring pages for adults (Printable PDF, A4). Reindeer portraits in lace-like mandalas, crowned with antlers, holly, baubles and gold filigree, drawn as detailed line art. Every page comes with its own full-colour guide showing that page\u2019s scene. 31 pages in one PDF set: cover + 30 colouring pages, A4. Print as many copies as you need for yourself (personal use).",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/pkejqph?offer_code=CHRISTMAS50",
+  "keyword": "Yuleverra Christmas mandala coloring book for adults",
+  "shelf": "quiet",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/yuleverra-b14-reindeer-portrait-mandalas/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/yuleverra-b14-reindeer-portrait-mandalas/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/yuleverra-b14-reindeer-portrait-mandalas/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/payment/prod_4M5lBo3OPNCIiyJ96j27eh?discount_code=YULEVERRA70B"
+ },
+ {
+  "slug": "yuleverra-b15-gingerbread-lacework",
+  "title": "Yuleverra \u2014 Book 15: Gingerbread Lacework",
+  "category": "adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "price": 3.99,
+  "image": "assets/covers/yuleverra-b15-gingerbread-lacework.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f6dcdc",
+  "description": "Yuleverra \u2014 Book 15: Gingerbread Lacework: 30 Christmas ornamental mandala colouring pages for adults (Printable PDF, A4). Gingerbread lacework mandalas \u2014 gingerbread men, stars, bells and bows in delicate lace patterns, drawn as detailed line art. Every page comes with its own full-colour guide showing that page\u2019s scene. 31 pages in one PDF set: cover + 30 colouring pages, A4. Print as many copies as you need for yourself (personal use).",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/qzglg?offer_code=CHRISTMAS50",
+  "keyword": "Yuleverra Christmas mandala coloring book for adults",
+  "shelf": "quiet",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/yuleverra-b15-gingerbread-lacework/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/yuleverra-b15-gingerbread-lacework/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/yuleverra-b15-gingerbread-lacework/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/payment/prod_pLDEPIfUivbhaXTbD36tt?discount_code=YULEVERRA70B"
+ },
+ {
+  "slug": "yuleverra-b16-candy-cane-spirals",
+  "title": "Yuleverra \u2014 Book 16: Candy Cane Spirals",
+  "category": "adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "price": 3.99,
+  "image": "assets/covers/yuleverra-b16-candy-cane-spirals.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#e6e2d2",
+  "description": "Yuleverra \u2014 Book 16: Candy Cane Spirals: 30 Christmas ornamental mandala colouring pages for adults (Printable PDF, A4). Candy cane spirals wrapped in gold filigree, pinecones, baubles and holly, drawn as detailed line art. Every page comes with its own full-colour guide showing that page\u2019s scene. 31 pages in one PDF set: cover + 30 colouring pages, A4. Print as many copies as you need for yourself (personal use).",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/gqxcv?offer_code=CHRISTMAS50",
+  "keyword": "Yuleverra Christmas mandala coloring book for adults",
+  "shelf": "quiet",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/yuleverra-b16-candy-cane-spirals/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/yuleverra-b16-candy-cane-spirals/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/yuleverra-b16-candy-cane-spirals/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/payment/prod_6OfH6hl8mQOP9YLoeYGKZs?discount_code=YULEVERRA70B"
  }
 ]
