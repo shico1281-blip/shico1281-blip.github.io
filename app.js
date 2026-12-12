@@ -20,7 +20,7 @@ const XM_CODE = "CHRISTMAS50";
 // reads the code from the link and prices Creem checkout from its discount
 // (70% codes -> $1.20 on a $3.99 book, verified live). Gumroad always uses
 // CHRISTMAS50, so the note still names the Creem code, as before.
-const XM_70_CODES = ["CHRISTMAS70", "YULEVERRA70", "COZY70"];
+const XM_70_CODES = ["CHRISTMAS70", "YULEVERRA70", "YULEVERRA70B", "COZY70"];
 const creemCode = book => {
   try {
     const u = new URL(book.creemUrl || "");
