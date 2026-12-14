@@ -1,0 +1,128 @@
+# Deploy nilecoloringbooks.com from split-zip parts attached to a temp release.
+name: Deploy site from release parts
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Temp release tag holding site-dist.zip.part-* assets (e.g. deploy-v1.9.49-tmp)"
+        required: true
+        type: string
+      expected_sha256:
+        description: "SHA256 of the reassembled site-dist.zip (from make-deploy-parts.sh)"
+        required: true
+        type: string
+      version_label:
+        description: "Version label for the commit message (e.g. v1.9.49)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Guard - main branch only, sane inputs
+        env:
+          TAG: ${{ inputs.release_tag }}
+          EXPECTED: ${{ inputs.expected_sha256 }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "Refusing to deploy from $GITHUB_REF (main only)."; exit 1
+          fi
+          if ! printf '%s' "$TAG" | grep -Eq '^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$'; then
+            echo "Bad release_tag format."; exit 1
+          fi
+          if ! printf '%s' "$EXPECTED" | grep -Eiq '^[0-9a-f]{64}$'; then
+            echo "expected_sha256 must be 64 hex chars."; exit 1
+          fi
+
+      - uses: actions/checkout@v4
+
+      - name: Download parts, reassemble, verify SHA256
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+          EXPECTED: ${{ inputs.expected_sha256 }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/parts
+          gh release download "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --pattern 'site-dist.zip.part-*' \
+            --dir /tmp/parts
+          ls -l /tmp/parts
+          count=$(find /tmp/parts -name 'site-dist.zip.part-*' | wc -l)
+          if [ "$count" -lt 1 ]; then echo "No parts downloaded."; exit 1; fi
+          cat /tmp/parts/site-dist.zip.part-* > /tmp/site-dist.zip
+          actual=$(sha256sum /tmp/site-dist.zip | cut -d' ' -f1)
+          expected=$(printf '%s' "$EXPECTED" | tr 'A-F' 'a-f')
+          echo "parts:    $count"
+          echo "zip size: $(stat -c%s /tmp/site-dist.zip) bytes"
+          echo "expected: $expected"
+          echo "actual:   $actual"
+          if [ "$actual" != "$expected" ]; then
+            echo "SHA256 MISMATCH - aborting, repo untouched."; exit 1
+          fi
+          unzip -t /tmp/site-dist.zip > /dev/null
+          echo "SHA256 OK, zip integrity OK."
+
+      - name: Extract and sanity-check the new tree
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/site-new
+          unzip -q /tmp/site-dist.zip -d /tmp/site-new
+          for f in index.html sitemap.xml catalog.json CNAME \
+                   coloring-studio.html \
+                   9f182f4b6ace4536b4d28d98169c46f7.txt \
+                   pinterest-1b194.html videos/index.html; do
+            if [ ! -f "/tmp/site-new/$f" ]; then
+              echo "Missing required file in new tree: $f"; exit 1
+            fi
+          done
+          if [ -e /tmp/site-new/site-dist-for-drop.zip ]; then
+            echo "site-dist-for-drop.zip inside the tree - aborting."; exit 1
+          fi
+          echo "files in new tree: $(find /tmp/site-new -type f | wc -l)"
+          echo "book pages:        $(find /tmp/site-new/books -mindepth 2 -name index.html | wc -l)"
+          echo "sitemap URLs:      $(grep -c '<loc>' /tmp/site-new/sitemap.xml)"
+          grep -o '[0-9]* books · [0-9]* bundles' /tmp/site-new/index.html | head -1
+          grep -o '[0-9]* videos: [0-9]* long videos + [0-9]* Shorts' /tmp/site-new/videos/index.html | head -1
+
+      - name: Mirror new tree over the repo (rsync --delete, keep .git/.github)
+        run: |
+          set -euo pipefail
+          rsync -a --delete --checksum \
+            --exclude '.git/' \
+            --exclude '.github/' \
+            /tmp/site-new/ ./
+          rm -f site-dist-for-drop.zip
+          git status --short | head -n 50
+          echo "changed paths: $(git status --porcelain | wc -l)"
+
+      - name: Commit and push
+        env:
+          TAG: ${{ inputs.release_tag }}
+          VERSION: ${{ inputs.version_label }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit - live tree already matches."
+            exit 0
+          fi
+          label="${VERSION:-$TAG}"
+          git commit -m "Deploy site ${label} via Actions (release parts, SHA256 verified)"
+          git push
+          echo "Pushed. Pages will build from main; verify the live site,"
+          echo "then delete the temp release and its tag (${TAG})."
