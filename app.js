@@ -31,17 +31,17 @@ const dialogCode = book => creemCode(book);
 const creemPct = book => XM_70_CODES.includes(creemCode(book)) ? 70 : 50;
 const XM_END = new Date("2026-12-25T23:59:59+02:00");
 const salePrice = price => price == null ? null : (Math.round(Number(price) * 50) / 100).toFixed(2);
-// Gumroad CHRISTMAS50 rounds DOWN (verified live: $3.99->$1.99, $2.25->$1.12,
-// $4.49->$2.24); Creem rounds half-up ($3.99->$2.00). Cute Cow is excluded
-// from the Gumroad offer and stays $1.49 there (verified live 15 Dec).
+// Prices unified 16 Dec: Gumroad base raised so 50% CHRISTMAS50 checkout
+// equals Creem exactly ($4.00->$2.00, $2.26->$1.13, $3.76->$1.88,
+// $4.50->$2.25, $3.00->$1.50, $5.00->$2.50, $7.00->$3.50).
+// Cute Cow is Creem-only ($0.75); it has no Gumroad link in catalog.json.
 const gumroadPrice = book => book == null || book.price == null ? null
-  : book.slug === "cute-cow" ? Number(book.price).toFixed(2)
   : (Math.floor(Number(book.price) * 50) / 100).toFixed(2);
 
 // Christmas on Creem — verified checkout totals with CHRISTMAS50.
 // At 50% the Creem totals coincide with Gumroad's computed prices, so the
 // lookup mirrors salePrice() (kept as a lookup, never computed).
-const XM_CREEM_TOTALS = {"1.49": "0.75", "2.25": "1.13", "2.99": "1.50", "3.75": "1.88", "3.99": "2.00", "4.49": "2.25", "4.99": "2.50", "6.99": "3.50"};
+const XM_CREEM_TOTALS = {"1.49": "0.75", "2.26": "1.13", "3.00": "1.50", "3.76": "1.88", "4.00": "2.00", "4.50": "2.25", "5.00": "2.50", "7.00": "3.50"};
 const creemPrice = book => {
   const price = book == null ? null : book.price;
   if (price == null) return null;
@@ -107,7 +107,7 @@ function openBook(slug) {
   const checkoutURL = safeCheckoutURL(book.purchaseUrl);
   const creemURL = safeCheckoutURL(book.creemUrl);
   const gumroadCheckout = checkoutURL
-    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Buy on Gumroad · ${book.price == null ? "See price" : money(gumroadPrice(book))} →</a><p class="xm-dialog-note">✦ Christmas: ${creemPct(book)}% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
+    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Buy on Gumroad · ${book.price == null ? "See price" : money(gumroadPrice(book))} →</a><p class="xm-dialog-note">✦ Christmas: 50% off applies automatically at checkout · Code <code class="xm-code">CHRISTMAS50</code> — ends Dec 25, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
     : "";
   const creemCheckout = creemURL
     ? `<a class="button ${checkoutURL ? "button-secondary" : "button-primary"}" href="${escapeHTML(creemURL.href)}" target="_blank" rel="noopener noreferrer">${checkoutURL ? "Buy with Creem" : "Get the book"} · ${book.price == null ? "See price" : money(creemPrice(book))} →</a>${checkoutURL ? "" : `<p class="xm-dialog-note">✦ Christmas: ${creemPct(book)}% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p>`}<p class="book-actual-note">${checkoutURL ? "Also on Creem — checkout opens on creem.io." : "Checkout opens on creem.io."}</p>`
