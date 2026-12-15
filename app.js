@@ -31,6 +31,12 @@ const dialogCode = book => creemCode(book);
 const creemPct = book => XM_70_CODES.includes(creemCode(book)) ? 70 : 50;
 const XM_END = new Date("2026-12-25T23:59:59+02:00");
 const salePrice = price => price == null ? null : (Math.round(Number(price) * 50) / 100).toFixed(2);
+// Gumroad CHRISTMAS50 rounds DOWN (verified live: $3.99->$1.99, $2.25->$1.12,
+// $4.49->$2.24); Creem rounds half-up ($3.99->$2.00). Cute Cow is excluded
+// from the Gumroad offer and stays $1.49 there (verified live 15 Dec).
+const gumroadPrice = book => book == null || book.price == null ? null
+  : book.slug === "cute-cow" ? Number(book.price).toFixed(2)
+  : (Math.floor(Number(book.price) * 50) / 100).toFixed(2);
 
 // Christmas on Creem — verified checkout totals with CHRISTMAS50.
 // At 50% the Creem totals coincide with Gumroad's computed prices, so the
@@ -44,7 +50,7 @@ const creemPrice = book => {
 };
 // The price shown on a card/dialog is the cheapest actually-buyable sale
 // price: Gumroad's when a Gumroad link exists, otherwise Creem's.
-const shownSalePrice = book => book.purchaseUrl ? salePrice(book.price) : creemPrice(book);
+const shownSalePrice = book => Math.min(...[book.purchaseUrl ? gumroadPrice(book) : null, book.creemUrl ? creemPrice(book) : null].filter(v => v != null).map(Number)).toFixed(2);
 const money = value => "$" + Number(value).toFixed(2);
 
 function coverMarkup(book) {
@@ -101,7 +107,7 @@ function openBook(slug) {
   const checkoutURL = safeCheckoutURL(book.purchaseUrl);
   const creemURL = safeCheckoutURL(book.creemUrl);
   const gumroadCheckout = checkoutURL
-    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Get the book · ${book.price == null ? "See price" : money(salePrice(book.price))} →</a><p class="xm-dialog-note">✦ Christmas: ${creemPct(book)}% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
+    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Buy on Gumroad · ${book.price == null ? "See price" : money(gumroadPrice(book))} →</a><p class="xm-dialog-note">✦ Christmas: ${creemPct(book)}% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
     : "";
   const creemCheckout = creemURL
     ? `<a class="button ${checkoutURL ? "button-secondary" : "button-primary"}" href="${escapeHTML(creemURL.href)}" target="_blank" rel="noopener noreferrer">${checkoutURL ? "Buy with Creem" : "Get the book"} · ${book.price == null ? "See price" : money(creemPrice(book))} →</a>${checkoutURL ? "" : `<p class="xm-dialog-note">✦ Christmas: ${creemPct(book)}% off applies automatically at checkout · Code <code class="xm-code">${dialogCode(book)}</code> — ends Dec 25, 2026.</p>`}<p class="book-actual-note">${checkoutURL ? "Also on Creem — checkout opens on creem.io." : "Checkout opens on creem.io."}</p>`
