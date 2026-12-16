@@ -35,7 +35,11 @@ const salePrice = price => price == null ? null : (Math.round(Number(price) * 50
 // equals Creem exactly ($4.00->$2.00, $2.26->$1.13, $3.76->$1.88,
 // $4.50->$2.25, $3.00->$1.50, $5.00->$2.50, $7.00->$3.50).
 // Cute Cow is Creem-only ($0.75); it has no Gumroad link in catalog.json.
+// 16 Dec ruling: the 24 books with 70% Creem codes ($1.20) had their
+// Gumroad base lowered $4.00->$2.40, so CHRISTMAS50 checkout is also
+// $1.20. Gumroad price for those books = 30% of catalog price.
 const gumroadPrice = book => book == null || book.price == null ? null
+  : creemPct(book) === 70 ? (Math.round(Number(book.price) * 30) / 100).toFixed(2)
   : (Math.floor(Number(book.price) * 50) / 100).toFixed(2);
 
 // Christmas on Creem — verified checkout totals with CHRISTMAS50.
