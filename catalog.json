@@ -42,12 +42,12 @@
   "width": 430,
   "height": 608,
   "cardColor": "#e4f1dd",
-  "description": "Animal coloring book with 25 pages: cover + 24 friendly forest animal coloring pages. A4 PDF. Instant download.",
+  "description": "Animal coloring book with 25 pages: cover + 24 friendly forest animal coloring pages. A4 and US Letter PDFs. Instant download.",
   "purchaseUrl": "https://sherif261.gumroad.com/l/ntawdj?offer_code=CHRISTMAS50",
   "keyword": "Animal coloring book",
   "shelf": "animals",
   "pages": 25,
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "previews": [
    {
     "src": "assets/previews/forest-animal-friends/deer.webp",
@@ -92,12 +92,12 @@
   "width": 430,
   "height": 608,
   "cardColor": "#e5f2fd",
-  "description": "Back to school coloring book — 24 coloring pages following a boy through his school day. A4 PDF. Instant download.",
+  "description": "Back to school coloring book — 24 coloring pages following a boy through his school day. A4 and US Letter PDFs. Instant download.",
   "purchaseUrl": "https://sherif261.gumroad.com/l/xdeex?offer_code=CHRISTMAS50",
   "keyword": "Back to school coloring book",
   "shelf": "school",
   "pages": 24,
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "creemUrl": "https://www.creem.io/product/prod_47spADhIVpDJ4ve6M1rkyd?discount_code=CHRISTMAS50B"
  },
  {
@@ -395,12 +395,12 @@
   "width": 430,
   "height": 608,
   "cardColor": "#f5e6c8",
-  "description": "Egyptian mandala coloring book for adults — Book 1: Pharaohs: 25 intricate printable pharaoh coloring pages: a golden pharaoh bust, a pharaoh with crook and flail, a uraeus cobra crown, Nefertiti, thrones, chariots, cartouches and more. Detailed Egyptian mandalas for relaxing coloring and stress relief. A4 PDF. Instant download.",
+  "description": "Egyptian mandala coloring book for adults — Book 1: Pharaohs: 25 intricate printable pharaoh coloring pages: a golden pharaoh bust, a pharaoh with crook and flail, a uraeus cobra crown, Nefertiti, thrones, chariots, cartouches and more. Detailed Egyptian mandalas for relaxing coloring and stress relief. A4 and US Letter PDFs. Instant download.",
   "purchaseUrl": "",
   "keyword": "Egyptian mandala coloring book",
   "shelf": "quiet",
   "pages": 26,
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "previews": [
    {
     "src": "assets/previews/pharaonic-mandala-book-1-pharaohs/pharaoh-bust.webp",
@@ -6470,12 +6470,12 @@
   "width": 430,
   "height": 608,
   "cardColor": "#d0e1f2",
-  "description": "MIZAN — Egyptian Ornamental Mandalas: 50 mandala colouring pages for adults (Printable PDF, A4). Fifty ornamental mandalas inspired by Egyptian art and geometry — lotus blooms, sun discs, scarab wings and intricate interlaced patterns, drawn as detailed line art. 51 pages in one PDF set: cover + 50 colouring pages, A4. Print as many copies as you need for yourself (personal use).",
+  "description": "MIZAN — Egyptian Ornamental Mandalas: 50 mandala colouring pages for adults (Printable PDFs, A4 and US Letter). Fifty ornamental mandalas inspired by Egyptian art and geometry — lotus blooms, sun discs, scarab wings and intricate interlaced patterns, drawn as detailed line art. 51 pages in one PDF set: cover + 50 colouring pages, in A4 and US Letter PDFs. Print as many copies as you need for yourself (personal use).",
   "purchaseUrl": "https://sherif261.gumroad.com/l/fxkojm?offer_code=CHRISTMAS50",
   "keyword": "Egyptian mandala coloring book for adults",
   "shelf": "quiet",
   "pages": 51,
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "previews": [
    {
     "src": "assets/previews/mizan-egyptian-ornamental-mandalas/page-05.webp",
