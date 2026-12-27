@@ -7707,5 +7707,38 @@
    }
   ],
   "creemUrl": "https://www.creem.io/payment/prod_6nFVvvwO6vI6aesMdcsMsT?discount_code=NEWYEAR50D"
+ },
+ {
+  "slug": "brightguard-b38-the-orchard-above-the-streets",
+  "title": "BRIGHTGUARD Season 2 B38: The Orchard Above the Streets",
+  "category": "kids",
+  "kind": "Coloring book",
+  "price": 3.99,
+  "gumroadBase": 3.99,
+  "image": "assets/covers/brightguard-b38-the-orchard-above-the-streets.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#e6f0dc",
+  "description": "BRIGHTGUARD Season 2 B38: The Orchard Above the Streets. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids. Join the Brightguard crew on an orchard adventure above the streets, with a colour guide on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "",
+  "keyword": "BRIGHTGUARD Season 2 B38 The Orchard Above the Streets coloring book",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/brightguard-b38-the-orchard-above-the-streets/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/brightguard-b38-the-orchard-above-the-streets/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/brightguard-b38-the-orchard-above-the-streets/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_3FChERQ6w4H56tq8Aih1ja?discount_code=NEWYEAR50B38"
  }
 ]
