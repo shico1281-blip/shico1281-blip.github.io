@@ -7304,6 +7304,39 @@
   "creemUrl": "https://www.creem.io/payment/prod_5WugMJv0cqbslDdlJn1rhQ?discount_code=NEWYEAR50"
  },
  {
+  "slug": "mosaicopia-b7-the-treehouse-library-of-living-patterns",
+  "title": "MOSAICOPIA — Book 7: The Treehouse Library of Living Patterns",
+  "category": "kids",
+  "kind": "Coloring book",
+  "price": 4.0,
+  "gumroadBase": 4.0,
+  "image": "assets/covers/mosaicopia-b7-the-treehouse-library-of-living-patterns.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f2e4d0",
+  "description": "MOSAICOPIA — Book 7: The Treehouse Library of Living Patterns. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids. Climb into a treehouse library where the patterns come alive — read on the floor, run through the garden, hang a star lantern, walk through the arch and gather round an open book, with a colour guide on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://www.creem.io/product/prod_2oSkyGDxDJiS3eIUxeStrF?discount_code=NEWYEAR50B07",
+  "keyword": "MOSAICOPIA — Book 7: The Treehouse Library of Living Patterns coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/mosaicopia-b7-the-treehouse-library-of-living-patterns/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/mosaicopia-b7-the-treehouse-library-of-living-patterns/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/mosaicopia-b7-the-treehouse-library-of-living-patterns/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_2oSkyGDxDJiS3eIUxeStrF?discount_code=NEWYEAR50B07"
+ },
+ {
   "slug": "mosaicopia-b8-the-singing-tile-market",
   "title": "MOSAICOPIA — Book 8: The Singing Tile Market",
   "category": "kids",
