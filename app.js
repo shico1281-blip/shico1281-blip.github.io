@@ -49,7 +49,7 @@ const gumroadPrice = book => {
 // Christmas on Creem — verified checkout totals with CHRISTMAS50.
 // At 50% the Creem totals coincide with Gumroad's computed prices, so the
 // lookup mirrors salePrice() (kept as a lookup, never computed).
-const XM_CREEM_TOTALS = {"1.49": "0.75", "2.26": "1.13", "3.00": "1.50", "3.76": "1.88", "4.00": "2.00", "4.50": "2.25", "5.00": "2.50", "7.00": "3.50"};
+const XM_CREEM_TOTALS = {"3.99": "1.99", "1.49": "0.75", "2.26": "1.13", "3.00": "1.50", "3.76": "1.88", "4.00": "2.00", "4.50": "2.25", "5.00": "2.50", "7.00": "3.50"};
 const creemPrice = book => {
   const price = book == null ? null : book.price;
   if (price == null) return null;
