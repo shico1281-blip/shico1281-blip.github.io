@@ -114,16 +114,28 @@ function setFilter(filter) {
 function openBook(slug) {
   const book = products.find(item => item.slug === slug);
   if (!book) return;
-  const checkoutURL = safeCheckoutURL(book.purchaseUrl);
-  const creemURL = safeCheckoutURL(book.creemUrl);
-  const gumroadCheckout = checkoutURL
-    ? `<a class="button button-primary" href="${escapeHTML(checkoutURL.href)}" target="_blank" rel="noopener noreferrer">Buy on Gumroad · ${book.price == null ? "See price" : money(gumroadPrice(book))} →</a><p class="xm-dialog-note">✦ New Year: 50% off applies automatically at checkout · Code <code class="xm-code">NEWYEAR50</code> on Gumroad — ends Dec 31, 2026.</p><p class="book-actual-note">Checkout opens on ${escapeHTML(checkoutURL.hostname)}.</p>`
-    : "";
-  const creemCheckout = creemURL
-    ? `<a class="button ${checkoutURL ? "button-secondary" : "button-primary"}" href="${escapeHTML(creemURL.href)}" target="_blank" rel="noopener noreferrer">${checkoutURL ? "Buy with Creem" : "Get the book"} · ${book.price == null ? "See price" : money(creemPrice(book))} →</a>${checkoutURL ? "" : `<p class="xm-dialog-note">✦ New Year: 50% off until Dec 31, 2026.</p>`}<p class="book-actual-note">${checkoutURL ? "Also on Creem — checkout opens on creem.io." : "Checkout opens on creem.io."}</p>`
-    : "";
-  const checkout = (gumroadCheckout || creemCheckout)
-    ? gumroadCheckout + creemCheckout
+  // Mony 27 Dec: a button takes its name from its own link. Gumroad link
+  // = "Buy on Gumroad", Creem link = "Buy with Creem" — whichever catalog
+  // field the link sits in. Identical links render once, never twice.
+  const seen = new Set();
+  const storeButtons = [book.purchaseUrl, book.creemUrl]
+    .map(safeCheckoutURL)
+    .filter(url => url && !seen.has(url.href) && seen.add(url.href))
+    .map((url, i) => {
+      const host = url.hostname.toLowerCase();
+      const isGumroad = host === "gumroad.com" || host.endsWith(".gumroad.com");
+      const label = isGumroad ? "Buy on Gumroad" : "Buy with Creem";
+      const price = book.price == null ? "See price" : money(isGumroad ? gumroadPrice(book) : creemPrice(book));
+      const note = i === 0
+        ? (isGumroad
+          ? `<p class="xm-dialog-note">✦ New Year: 50% off applies automatically at checkout · Code <code class="xm-code">NEWYEAR50</code> on Gumroad — ends Dec 31, 2026.</p>`
+          : `<p class="xm-dialog-note">✦ New Year: 50% off until Dec 31, 2026.</p>`)
+        : "";
+      const where = i === 0 ? `Checkout opens on ${escapeHTML(url.hostname)}.` : `Also on ${isGumroad ? "Gumroad" : "Creem"} — checkout opens on ${escapeHTML(url.hostname)}.`;
+      return `<a class="button ${i === 0 ? "button-primary" : "button-secondary"}" href="${escapeHTML(url.href)}" target="_blank" rel="noopener noreferrer">${label} · ${price} →</a>${note}<p class="book-actual-note">${where}</p>`;
+    });
+  const checkout = storeButtons.length
+    ? storeButtons.join("")
     : '<p class="pending-link">Purchase link pending. This preview does not take payments.</p>';
   const previews = Array.isArray(book.previews) ? book.previews : [];
   const previewHTML = previews.length
