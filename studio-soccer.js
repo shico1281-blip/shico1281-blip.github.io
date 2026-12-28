@@ -38,7 +38,7 @@
   const buttons = {
     undo:root.querySelector("#soc-undo"), redo:root.querySelector("#soc-redo"),
     reset:root.querySelector("#soc-reset"), random:root.querySelector("#soc-random"),
-    save:root.querySelector("#soc-save"), saveSvg:root.querySelector("#soc-save-svg")
+    save:root.querySelector("#soc-save"), saveClean:root.querySelector("#soc-save-clean"), saveSvg:root.querySelector("#soc-save-svg")
   };
   const W = 1087, H = 1536, STORAGE = "ncb-soccer-studio-v1";
   const PALETTE_COLORS = palette.map(b => b.dataset.color.toUpperCase());
@@ -434,24 +434,39 @@
     redo.length = 0; report(); remember();
   });
   /* Compose the finished artwork: paint + freehand ink + line art, then the footer strip. */
-  function compose() {
-    const out=document.createElement("canvas"); out.width=W; out.height=H+92;
+  function compose(withFooter) {
+    if (withFooter === undefined) withFooter = true;
+    const out=document.createElement("canvas"); out.width=W; out.height=withFooter ? H+92 : H;
     const o=out.getContext("2d");
     o.fillStyle="#fff"; o.fillRect(0,0,out.width,out.height);
     o.drawImage(paint,0,0);
     o.drawImage(ink,0,0);
     o.globalCompositeOperation="multiply"; o.drawImage(lines,0,0,W,H);
     o.globalCompositeOperation="source-over";
-    o.fillStyle="#fff9f0"; o.fillRect(0,H,W,92);
-    o.fillStyle="#1f2a44"; o.fillRect(0,H,W,3);
-    o.textBaseline="middle";
-    o.font="bold 28px Arial, sans-serif";
-    o.fillText("nilecoloringbooks.com",32,H+32);
-    o.font="18px Arial, sans-serif";
-    o.fillText("sherif.in.26@gmail.com",32,H+64);
-    o.fillStyle="#ff7a3d"; o.beginPath(); o.arc(W-48,H+45,17,0,Math.PI*2); o.fill();
+    if (withFooter) {
+      o.fillStyle="#fff9f0"; o.fillRect(0,H,W,92);
+      o.fillStyle="#1f2a44"; o.fillRect(0,H,W,3);
+      o.textBaseline="middle";
+      o.font="bold 28px Arial, sans-serif";
+      o.fillText("nilecoloringbooks.com",32,H+32);
+      o.font="18px Arial, sans-serif";
+      o.fillText("sherif.in.26@gmail.com",32,H+64);
+      o.fillStyle="#ff7a3d"; o.beginPath(); o.arc(W-48,H+45,17,0,Math.PI*2); o.fill();
+    }
     return out;
   }
+  /* Clean copy (no footer strip) — the reward for leaving an email. */
+  buttons.saveClean.addEventListener("click", () => {
+    if (!ready) return;
+    buttons.saveClean.disabled=true;
+    try {
+      compose(false).toBlob(blob => {
+        buttons.saveClean.disabled=false;
+        if (!blob) { status.textContent="Save failed — please try again"; return; }
+        downloadBlob(blob, "my-soccer-coloring-clean-nilecoloringbooks.png");
+      },"image/png");
+    } catch (_) { buttons.saveClean.disabled=false; status.textContent="Save failed — please try again"; }
+  });
   function downloadBlob(blob, name) {
     const url=URL.createObjectURL(blob), link=document.createElement("a");
     link.href=url; link.download=name;
@@ -475,13 +490,13 @@
     if (!ready) return;
     buttons.saveSvg.disabled=true;
     try {
-      compose().toBlob(blob => {
+      compose(false).toBlob(blob => {
         buttons.saveSvg.disabled=false;
         if (!blob) { status.textContent="Save failed — please try again"; return; }
         const reader = new FileReader();
         reader.onload = () => {
-          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H+92}" viewBox="0 0 ${W} ${H+92}"><image href="${reader.result}" width="${W}" height="${H+92}"/></svg>`;
-          downloadBlob(new Blob([svg], {type:"image/svg+xml;charset=utf-8"}), "my-soccer-coloring-nilecoloringbooks.svg");
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><image href="${reader.result}" width="${W}" height="${H}"/></svg>`;
+          downloadBlob(new Blob([svg], {type:"image/svg+xml;charset=utf-8"}), "my-soccer-coloring-clean-nilecoloringbooks.svg");
         };
         reader.readAsDataURL(blob);
       },"image/png");
