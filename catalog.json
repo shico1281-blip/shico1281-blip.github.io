@@ -5728,6 +5728,40 @@
   "creemUrl": "https://www.creem.io/payment/prod_5OstNXpNzcFiSBXNKrK07D?discount_code=NEWYEAR50"
  },
  {
+  "slug": "christmas-wonder-club-b10-the-snowflake-castle",
+  "title": "Christmas Wonder Club — Book 10: The Snowflake Castle",
+  "category": "kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "price": 2.4,
+  "gumroadBase": 2.4,
+  "image": "assets/covers/christmas-wonder-club-b10-the-snowflake-castle.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f3e2c8",
+  "description": "Christmas Wonder Club — Book 10: The Snowflake Castle. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the snowflake castle — icy towers, sparkling windows and snowflake banners to colour. 7 color swatches on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/rgktji?offer_code=NEWYEAR50",
+  "keyword": "Christmas Wonder Club coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/christmas-wonder-club-b10-the-snowflake-castle/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b10-the-snowflake-castle/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b10-the-snowflake-castle/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_4USSq35fLZlHKXKpCpEepc?discount_code=NEWYEAR50-CWC-B10"
+ },
+ {
   "slug": "christmas-wonder-club-b9-the-candy-cane-forest-trail",
   "title": "Christmas Wonder Club — Book 9: The Candy Cane Forest Trail",
   "category": "kids",
