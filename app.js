@@ -54,11 +54,14 @@ const XM_CREEM_TOTALS = {"3.99": "2.00", "1.49": "0.75", "2.26": "1.13", "3.00":
 const creemPrice = book => {
   const price = book == null ? null : book.price;
   if (price == null) return null;
+  // A Creem link with no discount_code charges the full base price
+  // (Rumble B06, 28 Dec): the button must say that, not the sale price.
+  if (book.creemUrl && !book.creemUrl.includes("discount_code")) return Number(price).toFixed(2);
   return XM_CREEM_TOTALS[Number(price).toFixed(2)] || salePrice(price);
 };
 // The price shown on a card/dialog must never be below either checkout.
 // For $3.99 kids books that is Creem's $2.00, not Gumroad's $1.99.
-const shownSalePrice = book => book.category === "kids" && Number(book.price).toFixed(2) === "3.99"
+const shownSalePrice = book => book.category === "kids" && Number(book.price).toFixed(2) === "3.99" && (!book.creemUrl || book.creemUrl.includes("discount_code"))
   ? "2.00"
   : Math.min(...[book.purchaseUrl ? gumroadPrice(book) : null, book.creemUrl ? creemPrice(book) : null].filter(v => v != null).map(Number)).toFixed(2);
 const money = value => "$" + Number(value).toFixed(2);

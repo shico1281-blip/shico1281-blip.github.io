@@ -4810,6 +4810,40 @@
   "creemUrl": "https://www.creem.io/payment/prod_4GumttiliUeLNxJZT5PfZN?discount_code=NEWYEAR50"
  },
  {
+  "slug": "rumble-island-crew-b6-the-seeds-that-flew-away",
+  "title": "Rumble Island Crew — Book 6: The Seeds That Flew Away",
+  "category": "kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "price": 3.99,
+  "gumroadBase": 3.99,
+  "image": "assets/covers/rumble-island-crew-b6-the-seeds-that-flew-away.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#e6f3d5",
+  "description": "Rumble Island Crew — Book 6: The Seeds That Flew Away. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The crew plants the garden and the wind carries the seeds away. 7 color swatches on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/cfjxuc?offer_code=NEWYEAR50",
+  "keyword": "Rumble Island Crew coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/rumble-island-crew-b6-the-seeds-that-flew-away/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/rumble-island-crew-b6-the-seeds-that-flew-away/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/rumble-island-crew-b6-the-seeds-that-flew-away/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_2i3V1fefQPAgRxMU5XK5Fy"
+ },
+ {
   "slug": "rumble-island-crew-b8-the-moonstone-lantern-trail",
   "title": "Rumble Island Crew — Book 8: The Moonstone Lantern Trail",
   "category": "kids",
