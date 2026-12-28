@@ -5728,6 +5728,40 @@
   "creemUrl": "https://www.creem.io/payment/prod_5OstNXpNzcFiSBXNKrK07D?discount_code=NEWYEAR50"
  },
  {
+  "slug": "christmas-wonder-club-b11-the-polar-express-station",
+  "title": "Christmas Wonder Club — Book 11: The Polar Express Station",
+  "category": "kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "price": 2.4,
+  "gumroadBase": 2.4,
+  "image": "assets/covers/christmas-wonder-club-b11-the-polar-express-station.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f3e2c8",
+  "description": "Christmas Wonder Club — Book 11: The Polar Express Station. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the Polar Express station — a festive train, platform lanterns and snowy tracks to colour. 7 color swatches on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/wmsrz?offer_code=NEWYEAR50",
+  "keyword": "Christmas Wonder Club coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/christmas-wonder-club-b11-the-polar-express-station/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b11-the-polar-express-station/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b11-the-polar-express-station/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_6n91ZaqvGsmoiQbHdruYbV?discount_code=NEWYEAR50-CWC-B11"
+ },
+ {
   "slug": "christmas-wonder-club-b10-the-snowflake-castle",
   "title": "Christmas Wonder Club — Book 10: The Snowflake Castle",
   "category": "kids",
