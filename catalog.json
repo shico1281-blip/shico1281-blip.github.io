@@ -5728,6 +5728,40 @@
   "creemUrl": "https://www.creem.io/payment/prod_5OstNXpNzcFiSBXNKrK07D?discount_code=NEWYEAR50"
  },
  {
+  "slug": "christmas-wonder-club-b12-the-cozy-christmas-market",
+  "title": "Christmas Wonder Club — Book 12: The Cozy Christmas Market",
+  "category": "kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "price": 2.4,
+  "gumroadBase": 2.4,
+  "image": "assets/covers/christmas-wonder-club-b12-the-cozy-christmas-market.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f3e2c8",
+  "description": "Christmas Wonder Club — Book 12: The Cozy Christmas Market. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the cozy Christmas market — festive stalls, twinkling lanterns and warm cocoa to colour. 7 color swatches on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/spdsp?offer_code=NEWYEAR50",
+  "keyword": "Christmas Wonder Club coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/christmas-wonder-club-b12-the-cozy-christmas-market/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b12-the-cozy-christmas-market/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b12-the-cozy-christmas-market/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_5HLI6d7UuF5687sEstxjjX?discount_code=NEWYEAR50-CWC-B12"
+ },
+ {
   "slug": "christmas-wonder-club-b11-the-polar-express-station",
   "title": "Christmas Wonder Club — Book 11: The Polar Express Station",
   "category": "kids",
