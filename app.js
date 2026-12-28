@@ -29,7 +29,7 @@ const creemCode = book => {
 };
 const dialogCode = book => creemCode(book);
 const creemPct = book => 50; // NEWYEAR50/B/C all 50% until Dec 31; former 70% codes expired Dec 26/27 and are no longer displayed
-const XM_END = new Date("2026-12-31T23:59:59+02:00");
+const XM_END = new Date("2027-01-10T23:59:59+02:00");
 const salePrice = price => price == null ? null : (Math.round(Number(price) * 50) / 100).toFixed(2);
 // Prices unified 16 Dec: Gumroad base raised so 50% CHRISTMAS50 checkout
 // equals Creem exactly ($4.00->$2.00, $2.26->$1.13, $3.76->$1.88,
@@ -131,8 +131,8 @@ function openBook(slug) {
       const price = book.price == null ? "See price" : money(isGumroad ? gumroadPrice(book) : creemPrice(book));
       const note = i === 0
         ? (isGumroad
-          ? `<p class="xm-dialog-note">✦ New Year: 50% off applies automatically at checkout · Code <code class="xm-code">NEWYEAR50</code> on Gumroad — ends Dec 31, 2026.</p>`
-          : `<p class="xm-dialog-note">✦ New Year: 50% off until Dec 31, 2026.</p>`)
+          ? `<p class="xm-dialog-note">✦ New Year: 50% off applies automatically at checkout · Code <code class="xm-code">NEWYEAR50</code> on Gumroad — ends 10 January 2027.</p>`
+          : `<p class="xm-dialog-note">✦ New Year: 50% off until 10 January 2027.</p>`)
         : "";
       const where = i === 0 ? `Checkout opens on ${escapeHTML(url.hostname)}.` : `Also on ${isGumroad ? "Gumroad" : "Creem"} — checkout opens on ${escapeHTML(url.hostname)}.`;
       return `<a class="button ${i === 0 ? "button-primary" : "button-secondary"}" href="${escapeHTML(url.href)}" target="_blank" rel="noopener noreferrer">${label} · ${price} →</a>${note}<p class="book-actual-note">${where}</p>`;
@@ -217,7 +217,7 @@ loadCatalog();
   var now = new Date();
   var diff = XM_END - now;
   var days = Math.ceil(diff / 86400000);
-  el.textContent = diff <= 0 ? "· Sale ended Dec 31" : days > 1 ? "· " + days + " days left" : days === 1 ? "· Last day!" : "· Ends tonight!";
+  el.textContent = diff <= 0 ? "· Sale ended Jan 10" : days > 1 ? "· " + days + " days left" : days === 1 ? "· Last day!" : "· Ends tonight!";
 })();
 
 // Visitor counter (CountAPI alternative, no signup). First visit from a browser
