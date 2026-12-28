@@ -5728,6 +5728,40 @@
   "creemUrl": "https://www.creem.io/payment/prod_5OstNXpNzcFiSBXNKrK07D?discount_code=NEWYEAR50"
  },
  {
+  "slug": "christmas-wonder-club-b9-the-candy-cane-forest-trail",
+  "title": "Christmas Wonder Club — Book 9: The Candy Cane Forest Trail",
+  "category": "kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "price": 2.4,
+  "gumroadBase": 2.4,
+  "image": "assets/covers/christmas-wonder-club-b9-the-candy-cane-forest-trail.webp",
+  "width": 430,
+  "height": 608,
+  "cardColor": "#f3e2c8",
+  "description": "Christmas Wonder Club — Book 9: The Candy Cane Forest Trail. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club walks the candy cane forest trail — striped candy canes, snowy pines and sweet signposts to colour. 7 color swatches on every page. A4 print + view PDFs included.",
+  "purchaseUrl": "https://sherif261.gumroad.com/l/aueav?offer_code=NEWYEAR50",
+  "keyword": "Christmas Wonder Club coloring story book for kids",
+  "shelf": "ages-4-7",
+  "pages": 31,
+  "sizes": "A4",
+  "previews": [
+   {
+    "src": "assets/previews/christmas-wonder-club-b9-the-candy-cane-forest-trail/page-05.webp",
+    "label": "Page 5"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b9-the-candy-cane-forest-trail/page-14.webp",
+    "label": "Page 14"
+   },
+   {
+    "src": "assets/previews/christmas-wonder-club-b9-the-candy-cane-forest-trail/page-23.webp",
+    "label": "Page 23"
+   }
+  ],
+  "creemUrl": "https://www.creem.io/product/prod_3aJPqcFEfStIkehL2G7rbB?discount_code=NEWYEAR50-CWC-B09"
+ },
+ {
   "slug": "christmas-wonder-club-b8-the-gingerbread-village",
   "title": "Christmas Wonder Club — Book 8: The Gingerbread Village",
   "category": "kids",
