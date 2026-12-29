@@ -302,7 +302,7 @@
   "price": 2.26,
   "purchaseUrl": "https://sherif261.gumroad.com/l/bsacyp?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "cute-wild-animals",
   "title": "Cute Wild Animals",
   "width": 430
@@ -321,7 +321,7 @@
   "price": 2.26,
   "purchaseUrl": "https://sherif261.gumroad.com/l/rfuqjm?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "farm-and-friends",
   "title": "Farm & Friends",
   "width": 430
@@ -1079,7 +1079,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/jyrmib?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "little-city-detectives-b1-under-the-street",
   "title": "Little City Detectives — Book 1: Under the Street",
   "width": 430
@@ -1113,7 +1113,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/bkilb?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "little-city-detectives-b2-power-and-connections",
   "title": "Little City Detectives — Book 2: Power and Connections",
   "width": 430
@@ -1147,7 +1147,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/afydvy?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "little-city-detectives-b3-tunnels-and-trains",
   "title": "Little City Detectives — Book 3: Tunnels and Trains",
   "width": 430
@@ -1181,7 +1181,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/nkpauz?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "little-city-detectives-b4-how-the-whole-city-works",
   "title": "Little City Detectives — Book 4: How the Whole City Works",
   "width": 430
@@ -1215,7 +1215,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/civqh?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "little-nature-architects-b1-forest-builders",
   "title": "Little Nature Architects — Book 1: Forest Builders",
   "width": 430
@@ -4846,7 +4846,7 @@
  {
   "cardColor": "#e6f3d5",
   "category": "kids",
-  "creemUrl": "https://www.creem.io/product/prod_2i3V1fefQPAgRxMU5XK5Fy",
+  "creemUrl": "https://www.creem.io/product/prod_2i3V1fefQPAgRxMU5XK5Fy?discount_code=NEWYEAR50-RUMBLE-B06",
   "description": "Rumble Island Crew — Book 6: The Seeds That Flew Away. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The crew plants the garden and the wind carries the seeds away. 7 color swatches on every page. A4 print + view PDFs included.",
   "gumroadBase": 3.99,
   "height": 608,
@@ -5756,7 +5756,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/agdeyf?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "airport-b2-my-first-flight",
   "title": "Airport Coloring Book for Kids | My First Flight",
   "width": 430
@@ -5766,7 +5766,7 @@
   "category": "kids",
   "creemUrl": "https://www.creem.io/product/prod_5HLI6d7UuF5687sEstxjjX?discount_code=NEWYEAR50-CWC-B12",
   "description": "Christmas Wonder Club — Book 12: The Cozy Christmas Market. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the cozy Christmas market — festive stalls, twinkling lanterns and warm cocoa to colour. 7 color swatches on every page. A4 print + view PDFs included.",
-  "gumroadBase": 2.4,
+  "gumroadBase": 3.99,
   "height": 608,
   "image": "assets/covers/christmas-wonder-club-b12-the-cozy-christmas-market.webp",
   "keyword": "Christmas Wonder Club coloring story book for kids",
@@ -5787,7 +5787,7 @@
     "src": "assets/previews/christmas-wonder-club-b12-the-cozy-christmas-market/page-23.webp"
    }
   ],
-  "price": 2.4,
+  "price": 3.99,
   "purchaseUrl": "https://sherif261.gumroad.com/l/spdsp?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
   "sizes": "A4",
@@ -5800,7 +5800,7 @@
   "category": "kids",
   "creemUrl": "https://www.creem.io/product/prod_6n91ZaqvGsmoiQbHdruYbV?discount_code=NEWYEAR50-CWC-B11",
   "description": "Christmas Wonder Club — Book 11: The Polar Express Station. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the Polar Express station — a festive train, platform lanterns and snowy tracks to colour. 7 color swatches on every page. A4 print + view PDFs included.",
-  "gumroadBase": 2.4,
+  "gumroadBase": 3.99,
   "height": 608,
   "image": "assets/covers/christmas-wonder-club-b11-the-polar-express-station.webp",
   "keyword": "Christmas Wonder Club coloring story book for kids",
@@ -5821,7 +5821,7 @@
     "src": "assets/previews/christmas-wonder-club-b11-the-polar-express-station/page-23.webp"
    }
   ],
-  "price": 2.4,
+  "price": 3.99,
   "purchaseUrl": "https://sherif261.gumroad.com/l/wmsrz?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
   "sizes": "A4",
@@ -5834,7 +5834,7 @@
   "category": "kids",
   "creemUrl": "https://www.creem.io/product/prod_4USSq35fLZlHKXKpCpEepc?discount_code=NEWYEAR50-CWC-B10",
   "description": "Christmas Wonder Club — Book 10: The Snowflake Castle. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club visits the snowflake castle — icy towers, sparkling windows and snowflake banners to colour. 7 color swatches on every page. A4 print + view PDFs included.",
-  "gumroadBase": 2.4,
+  "gumroadBase": 3.99,
   "height": 608,
   "image": "assets/covers/christmas-wonder-club-b10-the-snowflake-castle.webp",
   "keyword": "Christmas Wonder Club coloring story book for kids",
@@ -5855,7 +5855,7 @@
     "src": "assets/previews/christmas-wonder-club-b10-the-snowflake-castle/page-23.webp"
    }
   ],
-  "price": 2.4,
+  "price": 3.99,
   "purchaseUrl": "https://sherif261.gumroad.com/l/rgktji?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
   "sizes": "A4",
@@ -5868,7 +5868,7 @@
   "category": "kids",
   "creemUrl": "https://www.creem.io/product/prod_3aJPqcFEfStIkehL2G7rbB?discount_code=NEWYEAR50-CWC-B09",
   "description": "Christmas Wonder Club — Book 9: The Candy Cane Forest Trail. A 31-page (cover + 30 coloring pages) A4 PORTRAIT coloring storybook for kids ages 4-10. The Christmas Wonder Club walks the candy cane forest trail — striped candy canes, snowy pines and sweet signposts to colour. 7 color swatches on every page. A4 print + view PDFs included.",
-  "gumroadBase": 2.4,
+  "gumroadBase": 3.99,
   "height": 608,
   "image": "assets/covers/christmas-wonder-club-b9-the-candy-cane-forest-trail.webp",
   "keyword": "Christmas Wonder Club coloring story book for kids",
@@ -5889,7 +5889,7 @@
     "src": "assets/previews/christmas-wonder-club-b9-the-candy-cane-forest-trail/page-23.webp"
    }
   ],
-  "price": 2.4,
+  "price": 3.99,
   "purchaseUrl": "https://sherif261.gumroad.com/l/aueav?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
   "sizes": "A4",
@@ -6774,7 +6774,7 @@
   "price": 4.0,
   "purchaseUrl": "https://sherif261.gumroad.com/l/edmduh?offer_code=NEWYEAR50",
   "shelf": "ages-4-7",
-  "sizes": "A4",
+  "sizes": "A4 + Letter",
   "slug": "the-lost-christmas-star",
   "title": "The Lost Christmas Star",
   "width": 430
@@ -7977,6 +7977,186 @@
   "sizes": "A4",
   "slug": "brightguard-b38-the-orchard-above-the-streets",
   "title": "BRIGHTGUARD Season 2 B38: The Orchard Above the Streets",
+  "width": 430
+ },
+ {
+  "cardColor": "#e8e2f2",
+  "category": "kids",
+  "creemNoCode": true,
+  "creemPrice": 1.99,
+  "creemUrl": "https://www.creem.io/product/prod_58dlKlXGug5LApgXPEk668",
+  "description": "Midnight Toy Museum — Book 1: The Lost Silver Star. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids ages 4-10. A midnight adventure in the toy museum to find the lost silver star — clockwork toys, moonlit halls and friendly toy friends to colour. A4 PDF. Instant download.",
+  "gumroadBase": 3.99,
+  "height": 608,
+  "image": "assets/covers/midnight-toy-museum-b01-the-lost-silver-star.webp",
+  "keyword": "Midnight Toy Museum coloring story book for kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "pages": 31,
+  "previews": [
+   {
+    "label": "Page 5",
+    "src": "assets/previews/midnight-toy-museum-b01-the-lost-silver-star/page-05.webp"
+   },
+   {
+    "label": "Page 14",
+    "src": "assets/previews/midnight-toy-museum-b01-the-lost-silver-star/page-14.webp"
+   },
+   {
+    "label": "Page 23",
+    "src": "assets/previews/midnight-toy-museum-b01-the-lost-silver-star/page-23.webp"
+   }
+  ],
+  "price": 3.99,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/midnight-toy-museum-b01-the-lost-silver-star?offer_code=NEWYEAR50",
+  "shelf": "ages-4-7",
+  "sizes": "A4",
+  "slug": "midnight-toy-museum-b01-the-lost-silver-star",
+  "title": "Midnight Toy Museum — Book 1: The Lost Silver Star",
+  "width": 430
+ },
+ {
+  "cardColor": "#e8e2f2",
+  "category": "kids",
+  "creemNoCode": true,
+  "creemPrice": 1.99,
+  "creemUrl": "https://www.creem.io/product/prod_5niPKcdyfEtFxRbQSTkkRf",
+  "description": "Midnight Toy Museum — Book 2: The Runaway Clockwork Train. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids ages 4-10. The clockwork train has run away through the midnight toy museum — winding tracks, toy stations and a chase to colour. A4 PDF. Instant download.",
+  "gumroadBase": 3.99,
+  "height": 608,
+  "image": "assets/covers/midnight-toy-museum-b02-the-runaway-clockwork-train.webp",
+  "keyword": "Midnight Toy Museum coloring story book for kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "pages": 31,
+  "previews": [
+   {
+    "label": "Page 5",
+    "src": "assets/previews/midnight-toy-museum-b02-the-runaway-clockwork-train/page-05.webp"
+   },
+   {
+    "label": "Page 14",
+    "src": "assets/previews/midnight-toy-museum-b02-the-runaway-clockwork-train/page-14.webp"
+   },
+   {
+    "label": "Page 23",
+    "src": "assets/previews/midnight-toy-museum-b02-the-runaway-clockwork-train/page-23.webp"
+   }
+  ],
+  "price": 3.99,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/midnight-toy-museum-b02-the-runaway-clockwork-train?offer_code=NEWYEAR50",
+  "shelf": "ages-4-7",
+  "sizes": "A4",
+  "slug": "midnight-toy-museum-b02-the-runaway-clockwork-train",
+  "title": "Midnight Toy Museum — Book 2: The Runaway Clockwork Train",
+  "width": 430
+ },
+ {
+  "cardColor": "#e8e2f2",
+  "category": "kids",
+  "creemNoCode": true,
+  "creemPrice": 1.99,
+  "creemUrl": "https://www.creem.io/product/prod_6xG9qwSQsAypH3VaskfcCH",
+  "description": "Midnight Toy Museum — Book 3: The Missing Moon of the Toy Galaxy. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids ages 4-10. The moon of the toy galaxy is missing — rockets, planets and starry toys in the midnight museum to colour. A4 PDF. Instant download.",
+  "gumroadBase": 3.99,
+  "height": 608,
+  "image": "assets/covers/midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy.webp",
+  "keyword": "Midnight Toy Museum coloring story book for kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "pages": 31,
+  "previews": [
+   {
+    "label": "Page 5",
+    "src": "assets/previews/midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy/page-05.webp"
+   },
+   {
+    "label": "Page 14",
+    "src": "assets/previews/midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy/page-14.webp"
+   },
+   {
+    "label": "Page 23",
+    "src": "assets/previews/midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy/page-23.webp"
+   }
+  ],
+  "price": 3.99,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy?offer_code=NEWYEAR50",
+  "shelf": "ages-4-7",
+  "sizes": "A4",
+  "slug": "midnight-toy-museum-b03-the-missing-moon-of-the-toy-galaxy",
+  "title": "Midnight Toy Museum — Book 3: The Missing Moon of the Toy Galaxy",
+  "width": 430
+ },
+ {
+  "cardColor": "#e8e2f2",
+  "category": "kids",
+  "creemNoCode": true,
+  "creemPrice": 1.99,
+  "creemUrl": "https://www.creem.io/product/prod_4aCcFziYO7VO4Qk1aWFrD7",
+  "description": "Midnight Toy Museum — Book 4: The Grand Midnight Toy Parade. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids ages 4-10. The grand midnight toy parade marches through the museum — drums, banners and every toy friend to colour. A4 PDF. Instant download.",
+  "gumroadBase": 3.99,
+  "height": 608,
+  "image": "assets/covers/midnight-toy-museum-b04-the-grand-midnight-toy-parade.webp",
+  "keyword": "Midnight Toy Museum coloring story book for kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "pages": 31,
+  "previews": [
+   {
+    "label": "Page 5",
+    "src": "assets/previews/midnight-toy-museum-b04-the-grand-midnight-toy-parade/page-05.webp"
+   },
+   {
+    "label": "Page 14",
+    "src": "assets/previews/midnight-toy-museum-b04-the-grand-midnight-toy-parade/page-14.webp"
+   },
+   {
+    "label": "Page 23",
+    "src": "assets/previews/midnight-toy-museum-b04-the-grand-midnight-toy-parade/page-23.webp"
+   }
+  ],
+  "price": 3.99,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/midnight-toy-museum-b04-the-grand-midnight-toy-parade?offer_code=NEWYEAR50",
+  "shelf": "ages-4-7",
+  "sizes": "A4",
+  "slug": "midnight-toy-museum-b04-the-grand-midnight-toy-parade",
+  "title": "Midnight Toy Museum — Book 4: The Grand Midnight Toy Parade",
+  "width": 430
+ },
+ {
+  "cardColor": "#e8e2f2",
+  "category": "kids",
+  "creemNoCode": true,
+  "creemPrice": 1.99,
+  "creemUrl": "https://www.creem.io/product/prod_5H47UZnkgVSknq7tn81k4l",
+  "description": "The Ocean Above the Clouds — Book 2: The Cloudway Expedition. A 31-page (cover + 30 coloring pages) A4 coloring storybook for kids ages 4-10. An expedition along the cloudway above the ocean in the sky — cloud ships, sky waves and gentle sea friends to colour. A4 PDF. Instant download.",
+  "gumroadBase": 3.99,
+  "height": 608,
+  "image": "assets/covers/the-ocean-above-the-clouds-b2-the-cloudway-expedition.webp",
+  "keyword": "Ocean Above the Clouds coloring story book for kids",
+  "kind": "Coloring book",
+  "label": "Ages 4–10",
+  "pages": 31,
+  "previews": [
+   {
+    "label": "Page 5",
+    "src": "assets/previews/the-ocean-above-the-clouds-b2-the-cloudway-expedition/page-05.webp"
+   },
+   {
+    "label": "Page 14",
+    "src": "assets/previews/the-ocean-above-the-clouds-b2-the-cloudway-expedition/page-14.webp"
+   },
+   {
+    "label": "Page 23",
+    "src": "assets/previews/the-ocean-above-the-clouds-b2-the-cloudway-expedition/page-23.webp"
+   }
+  ],
+  "price": 3.99,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/dluxwe?offer_code=NEWYEAR50",
+  "shelf": "ages-4-7",
+  "sizes": "A4",
+  "slug": "the-ocean-above-the-clouds-b2-the-cloudway-expedition",
+  "title": "The Ocean Above the Clouds — Book 2: The Cloudway Expedition",
   "width": 430
  }
 ]

@@ -54,6 +54,10 @@ const XM_CREEM_TOTALS = {"3.99": "2.00", "1.49": "0.75", "2.26": "1.13", "3.00":
 const creemPrice = book => {
   const price = book == null ? null : book.price;
   if (price == null) return null;
+  // Explicit-price Creem products (creemNoCode, e.g. Toy Museum B1-B4 and
+  // Cloudway, 29 Dec): the Creem price itself is the buyer price ($1.99),
+  // no code exists and none may be appended to the link.
+  if (book.creemNoCode) return Number(book.creemPrice != null ? book.creemPrice : price).toFixed(2);
   // A Creem link with no discount_code charges the full base price
   // (Rumble B06, 28 Dec): the button must say that, not the sale price.
   if (book.creemUrl && !book.creemUrl.includes("discount_code")) return Number(price).toFixed(2);
@@ -122,7 +126,7 @@ function openBook(slug) {
   // field the link sits in. Identical links render once, never twice.
   const seen = new Set();
   const storeButtons = [book.purchaseUrl, book.creemUrl]
-    .map(safeCheckoutURL)
+    .map(url => safeCheckoutURL(url, book))
     .filter(url => url && !seen.has(url.href) && seen.add(url.href))
     .map((url, i) => {
       const host = url.hostname.toLowerCase();
@@ -154,7 +158,7 @@ function openBook(slug) {
   dialog.showModal();
 }
 
-function safeCheckoutURL(value) {
+function safeCheckoutURL(value, book) {
   if (!value) return null;
   try {
     const url = new URL(value);
@@ -167,7 +171,11 @@ function safeCheckoutURL(value) {
     // CHRISTMAS50B (Creem's 100-product cap) — catalog.json carries the
     // per-item code, so only set the default when the link has none.
     if (host === "gumroad.com" || host.endsWith(".gumroad.com")) url.searchParams.set("offer_code", XM_CODE);
-    if (host === "creem.io" || host.endsWith(".creem.io")) { if (!url.searchParams.has("discount_code")) url.searchParams.set("discount_code", XM_CODE); }
+    if (host === "creem.io" || host.endsWith(".creem.io")) {
+      // creemNoCode books are explicit-price on Creem: never append a code.
+      if (book && book.creemNoCode) url.searchParams.delete("discount_code");
+      else if (!url.searchParams.has("discount_code")) url.searchParams.set("discount_code", XM_CODE);
+    }
     return url;
   } catch { return null; }
 }
