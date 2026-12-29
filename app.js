@@ -189,8 +189,8 @@ async function loadCatalog() {
     products = data.filter(x => x.published !== false);
     renderCatalog();
     const count = document.querySelector(".catalog-count");
-    const books = products.filter(x => x.kind !== "Bundle").length;
-    const bundles = products.length - books;
+    const books = products.length;
+    const bundles = products.filter(x => x.kind === "Bundle").length;
     count.textContent = `${books} books · ${bundles} bundles`;
   } catch (error) {
     catalogNode.innerHTML = '<p role="alert">The bookshelf could not load. Please refresh the page.</p>';
