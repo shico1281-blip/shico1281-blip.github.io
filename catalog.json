@@ -7746,6 +7746,39 @@
  {
   "cardColor": "#f6e7c9",
   "category": "adults",
+  "description": "30 coloring pages of stags in royal heraldic and mandala ornament - crowns, shields, ornamental frames. 1792x2528 px PDF: cover + 30-page interior. Instant download.",
+  "gumroadBase": 4.0,
+  "height": 566,
+  "image": "assets/covers/regalia-beasts-b07-stag-crowns.webp",
+  "keyword": "Stag coloring book for adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "pages": 30,
+  "previews": [
+   {
+    "label": "Page 5 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b07-stag-crowns/page-05.webp"
+   },
+   {
+    "label": "Page 14 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b07-stag-crowns/page-14.webp"
+   },
+   {
+    "label": "Page 20 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b07-stag-crowns/page-20.webp"
+   }
+  ],
+  "price": 4.0,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/jgjuze?offer_code=NEWYEAR50",
+  "shelf": "quiet",
+  "sizes": "PDF · 1792×2528 px",
+  "slug": "regalia-beasts-b07-stag-crowns",
+  "title": "Stag Crowns",
+  "width": 400
+ },
+ {
+  "cardColor": "#f6e7c9",
+  "category": "adults",
   "creemUrl": "https://www.creem.io/product/prod_37lYks6GQySb3XNRX5VBRh?discount_code=NEWYEAR50-REGALIA-B08",
   "description": "30 coloring pages of wolves in royal heraldic and mandala ornament - crowns, shields, ornamental frames. 1792x2528 px PDF: cover + 30-page interior. Instant download.",
   "gumroadBase": 4.0,
