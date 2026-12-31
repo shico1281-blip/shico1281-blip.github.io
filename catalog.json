@@ -1,39 +1,5 @@
 [
  {
-  "cardColor": "#f6e7c9",
-  "category": "adults",
-  "creemUrl": "https://www.creem.io/product/prod_TtikKoU3isoHK5k5lj6BL?discount_code=NEWYEAR50-REGALIA-B09",
-  "description": "30 coloring pages of foxes in royal emblem and mandala ornament - crowns, shields, ornamental frames. 1792x2528 px PDF: cover + 30-page interior. Instant download.",
-  "gumroadBase": 4.0,
-  "height": 566,
-  "image": "assets/covers/regalia-beasts-b09-fox-nobility.webp",
-  "keyword": "Fox coloring book for adults",
-  "kind": "Coloring book",
-  "label": "For adults",
-  "pages": 30,
-  "previews": [
-   {
-    "label": "Page 5 — a full page from inside",
-    "src": "assets/previews/regalia-beasts-b09-fox-nobility/page-05.webp"
-   },
-   {
-    "label": "Page 14 — a full page from inside",
-    "src": "assets/previews/regalia-beasts-b09-fox-nobility/page-14.webp"
-   },
-   {
-    "label": "Page 23 — a full page from inside",
-    "src": "assets/previews/regalia-beasts-b09-fox-nobility/page-23.webp"
-   }
-  ],
-  "price": 4.0,
-  "purchaseUrl": "https://sherif261.gumroad.com/l/ioovak?offer_code=NEWYEAR50",
-  "shelf": "quiet",
-  "sizes": "PDF · 1792×2528 px",
-  "slug": "regalia-beasts-b09-fox-nobility",
-  "title": "Fox Nobility",
-  "width": 400
- },
- {
   "cardColor": "#fff0c7",
   "category": "kids",
   "creemUrl": "https://www.creem.io/product/prod_3I5QdnJAzLQjuErpONtDQA?discount_code=NEWYEAR50C",
@@ -7775,6 +7741,40 @@
   "sizes": "PDF · 1792×2528 px",
   "slug": "regalia-beasts-b06-cheetah-emblems",
   "title": "Cheetah Emblems",
+  "width": 400
+ },
+ {
+  "cardColor": "#f6e7c9",
+  "category": "adults",
+  "creemUrl": "https://www.creem.io/product/prod_37lYks6GQySb3XNRX5VBRh?discount_code=NEWYEAR50-REGALIA-B08",
+  "description": "30 coloring pages of wolves in royal heraldic and mandala ornament - crowns, shields, ornamental frames. 1792x2528 px PDF: cover + 30-page interior. Instant download.",
+  "gumroadBase": 4.0,
+  "height": 566,
+  "image": "assets/covers/regalia-beasts-b08-wolf-heraldry.webp",
+  "keyword": "Wolf coloring book for adults",
+  "kind": "Coloring book",
+  "label": "For adults",
+  "pages": 30,
+  "previews": [
+   {
+    "label": "Page 5 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b08-wolf-heraldry/page-05.webp"
+   },
+   {
+    "label": "Page 14 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b08-wolf-heraldry/page-14.webp"
+   },
+   {
+    "label": "Page 20 — a full page from inside",
+    "src": "assets/previews/regalia-beasts-b08-wolf-heraldry/page-20.webp"
+   }
+  ],
+  "price": 4.0,
+  "purchaseUrl": "https://sherif261.gumroad.com/l/ifpbip?offer_code=NEWYEAR50",
+  "shelf": "quiet",
+  "sizes": "PDF · 1792×2528 px",
+  "slug": "regalia-beasts-b08-wolf-heraldry",
+  "title": "Wolf Heraldry",
   "width": 400
  },
  {
